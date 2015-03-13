@@ -1,7 +1,7 @@
 ## wmadec 
 Windows版LMSに付属しているwmadec.exeの代替案
 
-```
+```bash
 #!/bin/bash
 #
 # wmadec ffmpeg wrapper. (c)http://774plugin.googlecode.com 
@@ -86,7 +86,7 @@ exec "$FFMPEG_PATH" -loglevel $FF_LOGLEVEL \
 ```
 
 ###ダウンロード
-  [http://j774plugin.googlecode.com/git/wmadec]
+  [http://t-yoshi.github.io/RadiRuKo-Plugin/wmadec]
   
 ###インストール (Linux)
   1. たとえば、/usr/bin/wmadec として保存。

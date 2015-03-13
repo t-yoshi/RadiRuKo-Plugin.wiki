@@ -6,7 +6,7 @@
  * 番組情報を表示します。SqueezeBox Touchでは日本語フォント化が必須です。
  
 ###インストール方法
- * Webセッティング画面 -> Plugins の一番下のAdditional Repositoriesに、<br><br>  [http://j774plugin.googlecode.com/git/repo.xml] を追加します。<br> <br>
+ * Webセッティング画面 -> Plugins の一番下のAdditional Repositoriesに、<br><br>  [http://t-yoshi.github.io/RadiRuKo-Plugin/repo.xml](http://t-yoshi.github.io/RadiRuKo-Plugin/repo.xml) を追加します。<br> <br>
  * 3rd Partyプラグインの欄に『らじる＆ラジコ基本プラグイン』が表示されます。
  * 必要に応じて『プレミアム用プラグイン』も同様にインストールします。<br>
     (プラグインのインストール/削除ごとにリブートが必要な場合あり)

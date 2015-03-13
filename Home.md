@@ -29,11 +29,12 @@
 
  | (例) |
  |------|
- | ![](https://j774plugin.googlecode.com/git/images/ss2.png)  |
+ | ![](https://raw.githubusercontent.com/t-yoshi/RadiRuKo-Plugin/gh-pages/ss2.png)  |
 
+<br>
 ###ライセンス
   GPL version 2
   
-  (注) このソフトウェアは個人作成によるものです。 
+  (注) このソフトウェアは個人作成によるものです。 <br>
   記載の会社名、サービス名は、一般に各社の商標または登録商標です。
   

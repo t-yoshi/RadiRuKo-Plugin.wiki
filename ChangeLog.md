@@ -2,7 +2,7 @@
 <br>
 ####v4.0.1-14/09/15 (基本)
   * w-radiko -> f-radiko
-  * 配布元変更: radiruko.coresv.net
+  * 配布元変更: ~~http://radiruko.coresv.net~~ &nbsp;  http://t-yoshi.github.io/RadiRuKo-Plugin
 <br>
 
 ####v4.0-14/05/01 (基本/プレミアム)

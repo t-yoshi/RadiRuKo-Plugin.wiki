@@ -85,8 +85,6 @@ exec "$FFMPEG_PATH" -loglevel $FF_LOGLEVEL \
      -ac $FF_NUM_CHANNELS $FF_OPTIONS -f $FF_OUTPUT_FMT "$FF_OUTFILE"
 ```
 
-###ダウンロード
-  [http://t-yoshi.github.io/RadiRuKo-Plugin/wmadec]
   
 ###インストール (Linux)
   1. たとえば、/usr/bin/wmadec として保存。

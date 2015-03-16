@@ -29,7 +29,7 @@
 
  | (例) |
  |------|
- | ![](https://raw.githubusercontent.com/t-yoshi/RadiRuKo-Plugin/gh-pages/ss2.png)  |
+ | ![](http://t-yoshi.github.io/RadiRuKo-Plugin/img/ss2.png)  |
 
 <br>
 ###ライセンス

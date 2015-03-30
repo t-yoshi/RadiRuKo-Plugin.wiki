@@ -1,13 +1,12 @@
 ###バージョン履歴
 <br>
-####v4.0.1-15/04/01 (基本/プレミアム)
+####v4.0.2-15/04/01 (基本/プレミアム)
   * 移転による局リストURL変更
-
+<br>
 ---
 ####v4.0.1-14/09/15 (基本)
   * w-radiko -> f-radiko
   * 配布元変更: ~~http://radiruko.coresv.net~~ &nbsp;  http://t-yoshi.github.io/RadiRuKo-Plugin
-<br>
 
 ####v4.0-14/05/01 (基本/プレミアム)
   * radikoプレミアム対応

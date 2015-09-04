@@ -1,11 +1,14 @@
 ###バージョン履歴
 <br>
-####v4.0.2-15/04/01 (基本/プレミアム) 
-  * 放送局リストURL変更 
+####v4.1.0-15/09/01 (プレミアム) 
+  * らじる (WMA to AAC)
 <br> 
 
 ---
 
+####v4.0.2-15/04/01 (基本/プレミアム) 
+  * 放送局リストURL変更 
+ 
 ####v4.0.1-14/09/15 (基本)
   * w-radiko -> f-radiko
   * 配布元変更: ~~ttp://radiruko.coresv.net~~ &nbsp;  http://t-yoshi.github.io/RadiRuKo-Plugin

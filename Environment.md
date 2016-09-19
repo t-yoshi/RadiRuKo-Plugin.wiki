@@ -11,8 +11,7 @@
        linux_enable="YES"
      
   ```
-   ヒント: 64bitの場合はcurlをインストールし、<br>
-   i386-freebsd/ffmpeg_binを/usr/local/binに放り込んで下さい。 
+   ヒント: LWP::Protocol::httpsとその関連モジュールが必要。<br>
 
   * **Linux (powerpc, sparc)**<br>
     コンパイル済のffmpegが含まれています。<br>
@@ -54,7 +53,7 @@
   zlib:
     ./configure; make; make install
         
-  ffmpeg-1.1:
+  ffmpeg-3:
     ./configure --extra-cflags="-I/usr/local/include" 
                 --extra-ldflags="-L/usr/local/lib -static"
                 --extra-libs="-lssl -lcrypto -lz" 

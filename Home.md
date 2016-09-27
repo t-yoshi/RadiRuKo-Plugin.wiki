@@ -38,6 +38,10 @@
   * メニューで「エリア外」と表示される。<BR>
     → エリア判定のため、LMS起動直後はネットに接続されている必要がある。<BR> 
 <br>
+
+###旧バージョン
+   [http://t-yoshi.github.io/RadiRuKo-Plugin/repo_old.xml](http://t-yoshi.github.io/RadiRuKo-Plugin/repo_old.xml)
+<br>
  
 ###ライセンス
   GPL version 2

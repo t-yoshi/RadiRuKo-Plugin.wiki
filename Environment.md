@@ -1,8 +1,11 @@
 ##動作環境について
   * **Windows**  
-  * **Linux (i386, x86_64, ARM)**
+  * **Linux (i386, x86_64, arm)**
   * **Mac OS X (v10.6-  intel x86_64)**<br>
    プラグインのインストールのみで動作します。<br>
+  
+  * **Linux (armhf)**<br>
+   Raspberry Pi1以降に最適化 (-march=armv6 -mfpu=vfp) <br>
   * **FreeBSD (i386)**<br>
    コンパイル済のffmpegが含まれています。<br>
    Linuxエミュレーション(linux.ko)で動作します。
@@ -12,11 +15,7 @@
      
   ```
    ヒント: LWP::Protocol::httpsとその関連モジュールが必要。<br>
-
-  * **Linux (powerpc, sparc)**<br>
-    コンパイル済のffmpegが含まれています。<br>
-    ただし、動作確認はしていません。  
-  
+ 
 <br>
 ###動作報告あり 
   * PCサーバー<br>

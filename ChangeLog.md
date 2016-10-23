@@ -1,12 +1,17 @@
 ###バージョン履歴
 <br>
+####v5.1-16/11/01 (基本、プレミアム、楽天) 
+  * arm(hard-float)向けffmpegバイナリの追加。
+  * powerpc、sparc向けffmpegバイナリの削除。
+  * SqueezeboxServer v7.5での動作改善。
+<br> 
+
+---
 ####v5.0-16/09/15 (基本、プレミアム、楽天) 
   * らじる各地域の対応、hls/rtmpe切り替え。  
   * ffmpegの更新 (v2.8 -> v3.1.3)
   * Rakuten.FM (実験版)
-<br> 
-
----
+  
 ####v4.2.0-15/12/24 (基本) 
   * ffmpegの更新 (v1.1 -> v2.8)
  

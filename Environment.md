@@ -4,7 +4,7 @@
   * **Mac OS X (v10.6-  intel x86_64)**<br>
    プラグインのインストールのみで動作します。<br>
   
-  * **Linux (armhf)**<br>
+  * **Linux (armhf / LMS7.9-)**<br>
    Raspberry Pi1以降に最適化 (-march=armv6 -mfpu=vfp) <br>
   * **FreeBSD (i386)**<br>
    コンパイル済のffmpegが含まれています。<br>
@@ -14,7 +14,7 @@
        linux_enable="YES"
      
   ```
-   ヒント: LWP::Protocol::httpsとその関連モジュールが必要。<br>
+   ヒント: https接続のために、LWP::Protocol::httpsモジュールかcurlコマンドが必要。<br>
  
 <br>
 ###動作報告あり 

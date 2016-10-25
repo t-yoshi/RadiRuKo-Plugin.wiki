@@ -14,8 +14,7 @@
        linux_enable="YES"
      
   ```
-   ヒント: https接続のために、LWP::Protocol::httpsモジュールかcurlコマンドが必要。<br>
- 
+    
 <br>
 ###動作報告あり 
   * PCサーバー<br>
@@ -33,15 +32,14 @@
   
 <br><br>
 
-####BSD等、上記以外のUnix系OSで動作させる方法
- 当プラグインの動作にはrtmpeに対応したffmpegが必要です。<br>
- 上級者向け。<br>
-  * v3.0からlibrtmpは使わず、ffmpegネイティブのrtmp、rtmpe実装に変更しました。
+###BSD等、上記以外のUnix系OSで動作させる方法
+ * 当プラグインの動作にはrtmpeに対応したffmpegが必要です。<br>上級者向け。<br>
  
  インストールの確認:   
  ```bash
   $ ffmpeg -protocols
     # rtmpe の行があること。
+    # librtmpではなく、ffmpegネイティブのrtmp、rtmpe実装であること。
  ```
 
  FreeBSDでソースからビルドした例:
@@ -59,17 +57,19 @@
     make; make install    
  ```
    
-   
-####動作時に作成されるファイル
-  * (SBSキャッシュフォルダ)/_cacheAuthKey.png
-
+ * https接続のために、LWP::Protocol::httpsモジュールかcurlコマンドが必要。 
+ 
+ <br>
 ---
   
 ####作者の開発環境、動作確認済み
-  LMS 7.8 - Squeezebox Touch - WM8741 DAC  
-    
-  Windows XP  
-  Debian linux wheezy (i386)  
-  CentOS 6 (i386, x86_64)  
-  FreeBSD 8.2 (i386)  
-  Buffalo LinkStation ARM-Linux 1.2GHz 256MB  
+| OS        | LMS          | Perl                 |
+| --------------- |:---------------:| --------------------|
+|Scientific5/i686  | 7.6.2 | 5.8.8 |
+|Debian8/amd64 | 7.9.0 | 5.20.2 |
+|FreeBSD10/amd64 | 7.5.4 | 5.16.3 |
+|WindowsXP  |    7.8.0 | ----- |
+|Buffalo LS-XHL | 7.9.0 | 5.14.2 |
+
+SqueezePlay 7.8.0-r328 <br>
+SqueezeBox Touch 7.8.0-r16754<br>

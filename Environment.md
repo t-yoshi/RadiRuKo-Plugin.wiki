@@ -1,14 +1,13 @@
 ##動作環境について
+  以下のOSではプラグインのインストールのみで動作します。
   * **Windows**  
   * **Linux (i386, x86_64, arm)**
   * **Mac OS X (v10.6-  intel x86_64)**<br>
-   プラグインのインストールのみで動作します。<br>
   
   * **Linux (armhf / LMS7.9-)**<br>
-   Raspberry Pi1以降に最適化 (-march=armv6 -mfpu=vfp) <br>
+   Raspberry Pi1以降に最適化済み。 (gcc -march=armv6 -mfpu=vfp) <br>
   * **FreeBSD (i386)**<br>
-   コンパイル済のffmpegが含まれています。<br>
-   Linuxエミュレーション(linux.ko)で動作します。
+   Linux用のffmpegバイナリにパスを通してあります。<br>
    ```bash
      # /etc/rc.conf に追加
        linux_enable="YES"

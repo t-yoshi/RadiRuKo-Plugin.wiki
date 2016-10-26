@@ -40,6 +40,7 @@
   $ ffmpeg -protocols
     # rtmpe の行があること。
     # librtmpではなく、ffmpegネイティブのrtmp、rtmpe実装であること。
+  
   $ ln -s /usr/local/bin/ffmpeg /usr/local/bin/ffmpeg_bin 
     # 当プラグインはffmpeg_binを探します。
  ```

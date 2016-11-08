@@ -53,9 +53,7 @@
     ./configure; make; make install
         
   ffmpeg-3:
-    ./configure --extra-cflags="-I/usr/local/include" 
-                --extra-ldflags="-L/usr/local/lib -static"
-                --extra-libs="-lssl -lcrypto -lz" 
+    ./configure --enable-openssl 
     make; make install    
  ```
    

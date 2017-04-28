@@ -5,6 +5,7 @@
   * arm(hard-float)向けffmpegバイナリの追加。
   * powerpc、sparc向けffmpegバイナリの削除。
   * SqueezeboxServer v7.5での動作改善。
+  * らじる番組情報の仕様変更 (v5.1.2)
 <br> 
 
 ---

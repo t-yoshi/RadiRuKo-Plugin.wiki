@@ -23,7 +23,7 @@
     - radiko.jpにプレミアム会員としてログインします。
     - **radiko_session** というCookieの内容を探します。これは40桁の16進数です。
       * Google Chrome の場合<br>アドレスバー内の左のアイコンをクリックし「Cookieとサイトデータ」からradiko.jp→Cookie。
-      * FireFox の場合<br>アドレスバー左の地球アイコンから詳細を表示、「Cookieの表示」。
+      * FireFox の場合<br>開発ツール→ストレージインスペクター→radiko.jp→**値**。
 
   * 当プラグインの設定ページでradiko_sessionを入力します。
 

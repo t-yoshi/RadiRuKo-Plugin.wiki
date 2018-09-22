@@ -1,6 +1,6 @@
 ## 動作環境について
   以下のOSではプラグインのインストールのみで動作します。
-  * **Windows**  
+  * **Windows (Vista以降)**  
   * **Linux (i386, x86_64, arm)**
   * **Mac OS X (v10.6-  intel x86_64)**<br>
   
@@ -19,7 +19,7 @@
 ### 動作報告あり
   * PCサーバー<br>
     Linux i386, FreeBSD<br>
-    Windows XP, Vista, 7(32,64bit)<br>
+    Windows 10<br>
     Mac OS X (Lion)<br>
 
   * NAS専用機<br>

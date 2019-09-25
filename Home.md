@@ -22,8 +22,8 @@
   * まず、以下の方法でクッキーを取得します。
     - radiko.jpにプレミアム会員としてログインします。
     - **radiko_session** というCookieの内容を探します。これは40桁の16進数です。
-      * Google Chrome の場合<br>アドレスバー内の左のアイコンをクリックし「Cookieとサイトデータ」からradiko.jp→Cookie。
-      * FireFox の場合<br>開発ツール→ストレージインスペクター→radiko.jp→**値**。
+      * Google Chrome の場合<br>アドレスバー内の左のアイコンをクリックし「Cookieとサイトデータ」からradiko.jp → Cookie
+      * FireFox / Edgeの場合<br>開発ツール → ストレージ → クッキー → radiko.jp
 
   * 当プラグインの設定ページでradiko_sessionを入力します。
 

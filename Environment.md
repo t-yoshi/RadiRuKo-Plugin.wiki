@@ -1,19 +1,8 @@
 ## 動作環境について
   以下のOSではプラグインのインストールのみで動作します。
   * **Windows (Vista以降)**  
-  * **Linux (i386, x86_64, arm)**
-  * **Mac OS X (v10.6-  intel x86_64)**<br>
-  
-  * **Linux (armhf / LMS7.9-)**<br>
-   Raspberry Pi1以降に最適化済み。 (gcc -march=armv6 -mfpu=vfp) <br>
-  * **FreeBSD (i386)**<br>
-   Linux用のffmpegバイナリにパスを通してあります。<br>
-   ```bash
-     # /etc/rc.conf に追加
-       linux_enable="YES"
-     
-  ```
-    
+  * **Linux (i386, x86_64, arm, armhf, aarch64)**
+  * **Mac OS X (v10.6-  intel x86_64)**<br>    
 <br>
 
 ### 動作報告あり
@@ -33,35 +22,11 @@
 <br><br>
 
 ### BSD等、上記以外のUnix系OSで動作させる方法
- * 当プラグインの動作にはrtmpeに対応したffmpegが必要です。<br>上級者向け。<br>
- 
- インストールの確認:   
- ```bash
-  $ ffmpeg -protocols
-    # rtmpe の行があること。
-    # librtmpではなく、ffmpegネイティブのrtmp、rtmpe実装であること。
-  
-  $ ln -s /usr/local/bin/ffmpeg /usr/local/bin/ffmpeg_bin 
-    # 当プラグインはffmpeg_binを探します。
- ```
-
- FreeBSDでソースからビルドした例:
- ```bash
-  OpenSSL:
-    ./config; make; make install
-  
-  zlib:
-    ./configure; make; make install
-        
-  ffmpeg-3:
-    ./configure --enable-openssl 
-    make; make install    
- ```
-   
- * https接続のために、LWP::Protocol::httpsモジュールかcurlコマンドが必要。 
+ * ffmpegをインストールします。
+ * https接続のために、PerlのLWP::Protocol::httpsモジュールかcurlコマンドをインストールします。 
  
  <br>
----
+
   
 #### 作者の開発環境、動作確認済み
 | OS         |   LMS |   Perl   | Kernel |

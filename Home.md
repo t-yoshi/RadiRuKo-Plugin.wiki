@@ -2,7 +2,7 @@
    <br>
  
 ### 基本プラグインの概要
- * Squeezebox Server v7.6以降で動作します。
+ * Squeezebox Server v7.7以降で動作します。
  * 番組情報を表示します。SqueezeBox Touchでは日本語フォント化が必須です。
  
 ### インストール方法

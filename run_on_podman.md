@@ -1,3 +1,4 @@
+```bash
 #!/usr/bin/env bash
 set -e
 
@@ -53,4 +54,4 @@ systemctl --user enable --now container-$CONTAINER_NAME.service
 # ログインしなくてもOS起動時に自動起動できるようにする
 # （ログインしていないユーザーが長時間実行されるサービスを実行できるようにする）
 #sudo loginctl enable-linger $USER
-
+```

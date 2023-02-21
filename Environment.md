@@ -17,7 +17,7 @@
 |Debian10   | x86_64  | 8.1.1 | 5.28.1 |
 |Windows 10 | 64bit | 7.9.4 | 5.14.1 |
 
-SqueezePlay 7.8.0-r328 <br>
+Squeezelite-X <br>
 SqueezeBox Touch 7.8.0-r16754<br>
 
  <br>

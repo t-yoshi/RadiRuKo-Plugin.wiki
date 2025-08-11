@@ -4,8 +4,8 @@
   * **Linux (i386, x86_64, arm, armhf, aarch64)**
 <br>
 
-### Mac等、上記以外のOSで動作させる方法
- * Homebrewなどでシステムにffmpegをインストールします。
+### Macなどで動作させる方法
+ * Homebrewでシステムにffmpegをインストールします。
  
 <br>
   

@@ -1,11 +1,10 @@
 ## 動作環境について
   以下のOSで動作するFFmpegバイナリが付属します。
-  * **Windows (Vista以降)**  
+  * **Windows (10以降)**  
   * **Linux (i386, x86_64, arm, armhf, aarch64)**
-  * **Mac OS X (v10.6-  intel x86_64)**<br>    
 <br>
 
-### Apple Silicon搭載のMac等、上記以外のUnix系OSで動作させる方法
+### Mac等、上記以外のUnix系OSで動作させる方法
  * Homebrewなどで各自ffmpegをインストールします。
  
 <br>

@@ -4,20 +4,19 @@
   * **Linux (i386, x86_64, arm, armhf, aarch64)**
 <br>
 
-### Mac等、上記以外のUnix系OSで動作させる方法
- * Homebrewなどで各自ffmpegをインストールします。
+### Mac等、上記以外のOSで動作させる方法
+ * Homebrewなどでシステムにffmpegをインストールします。
  
 <br>
   
 #### 作者の開発環境、動作確認済み
 | OS        | CPU |   LMS |   Perl   |
 | --------- | ----- |:-----:| ---------|
-|[RHEL9 Podman](https://github.com/t-yoshi/RadiRuKo-Plugin/wiki/run_on_podman)    | x86_64  | 8.3.0 | 5.32.1 |
-|Debian10   | x86_64  | 8.1.1 | 5.28.1 |
-|Windows 10 | 64bit | 7.9.4 | 5.14.1 |
+|[RHEL9 Podman](https://github.com/t-yoshi/RadiRuKo-Plugin/wiki/run_on_podman)    | x86_64  | 9.0.2 | 5.36.0 |
+|Windows 10 | 64bit | 9.0.2 | 5.32.1 |
 
 Squeezelite-X <br>
-SqueezeBox Touch 7.8.0-r16754<br>
+SqueezeBox Touch 9.0.1-r17023<br>
 
  <br>
 

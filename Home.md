@@ -2,7 +2,7 @@
 
  
 ### 基本プラグインの概要
- * 最新のLyrion Music Serverまたは旧Logitech Media Server 8.2以降で動作します。
+ * 最新のLyrion Music Serverで動作します。
  * 番組情報を表示します。SqueezeBox Touchでは日本語フォント化が必須です。
  
 ### インストール方法
